@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-25T05:33:24.406Z",
-  "dailyStorageSize": "0.647631847GB",
+  "date": "2026-12-26T05:29:20.556Z",
+  "dailyStorageSize": "0.666089552GB",
   "timePeriodForStorage": 30,
-  "ingressMessageCount": 4026,
+  "ingressMessageCount": 4142,
   "totalCostInUSD": {
-    "ic": 60.50859308844909,
-    "celestia": 188.77010521500029
+    "ic": 62.233466270691984,
+    "celestia": 196.86297518700033
   }
 }
